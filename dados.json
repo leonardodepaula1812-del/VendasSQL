@@ -1,0 +1,48 @@
+[
+    {
+        "produtos": {
+            "prod123" : "Notebook Dell",
+            "prod124" : "Tablet Samsumg",
+            "prod125" : "Smartphone Iphone",
+            "prod126" : "Playstation",
+            "prod127" : "Televisão Philips"
+    }
+    },
+    {
+        "vendedor" : {
+            "vend456" : "Vendedor Bras",
+            "vend457" : "Vendedor Cubas",
+            "vend458" : "Vendedor Shibata da Silva",
+            "vend459" : "Vendedor Compel",
+            "vend460" : "Vendedor Casas Bahia"
+        }
+    },
+    {
+        "preco" : {
+            "preco789" : "R$ 2550.00",
+            "preco790" : "R$ 3199.00",
+            "preco791" : "R$ 1999.00",
+            "preco792" : "R$ 3050.00",
+            "preco793" : "R$ 1999.00"
+        }
+    },
+    {
+        "imagemProdutos" : {
+            "image001": "<img src='img/notebook.jpg' width='300px'>",
+            "image002": "<img src='img/tablet.jpg' width='300px'>",
+            "image003": "<img src='img/celular.jpg' width='300px'>",
+            "image004": "<img src='img/playstation.jpg' width='300px'>",
+            "image005": "<img src='img/televisao.jpg' width='300px'>"
+        }
+    },
+    {
+        "nomeClientes" : {
+            "cliente004" : " Cliente Sergio",
+            "cliente005" : " Cliente Cleberson",
+            "cliente006" : " Cliente Jailson",
+            "cliente007" : " Cliente Jorge",
+            "cliente008" : " Cliente Mendes"
+        }
+
+    }
+]
